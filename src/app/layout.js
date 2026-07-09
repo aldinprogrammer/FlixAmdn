@@ -1,7 +1,7 @@
 import { Inter } from "next/font/google";
 import { AuthContextProvider } from "@/context/AuthContext";
-import PopunderAd from "@/components/PopunderAd";
 import "./globals.css";
+import Script from "next/script";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -15,9 +15,11 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={inter.className}>
         <AuthContextProvider>
-          <PopunderAd />
           {children}
         </AuthContextProvider>
+        <Script id="monetag-popunder" strategy="afterInteractive">
+          {`(function(s){s.dataset.zone='11262392',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))`}
+        </Script>
       </body>
     </html>
   );
