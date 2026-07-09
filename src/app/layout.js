@@ -2,6 +2,7 @@ import { Inter } from "next/font/google";
 import { AuthContextProvider } from "@/context/AuthContext";
 import PopunderAd from "@/components/PopunderAd";
 import "./globals.css";
+import Script from "next/script";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -18,6 +19,12 @@ export default function RootLayout({ children }) {
           <PopunderAd />
           {children}
         </AuthContextProvider>
+        <Script 
+          src="https://quge5.com/88/tag.min.js" 
+          data-zone="257959" 
+          strategy="afterInteractive" 
+          data-cfasync="false" 
+        />
       </body>
     </html>
   );
