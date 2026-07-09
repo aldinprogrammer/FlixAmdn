@@ -6,6 +6,8 @@ import { UserAuth } from '@/context/AuthContext';
 import { db } from '@/lib/firebase';
 import { arrayUnion, doc, onSnapshot, setDoc, updateDoc, getDoc } from 'firebase/firestore';
 import { Heart, Plus, Play, X } from 'lucide-react';
+import AdBanner300 from '@/components/ads/AdBanner300';
+
 export default function MovieDetail() {
   const { id } = useParams();
   const { user } = UserAuth();
@@ -220,6 +222,9 @@ export default function MovieDetail() {
               title="Video Player"
               style={{ borderRadius: '8px' }}
             ></iframe>
+            <div style={{ marginTop: '15px' }}>
+              <AdBanner300 />
+            </div>
           </div>
         </div>
       )}
