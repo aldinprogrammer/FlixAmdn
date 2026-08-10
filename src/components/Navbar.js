@@ -6,7 +6,6 @@ import { auth } from '../lib/firebase';
 import { signOut } from 'firebase/auth';
 import { usePathname, useRouter } from 'next/navigation';
 import { Search } from 'lucide-react';
-import AdBanner728 from './ads/AdBanner728';
 
 export default function Navbar() {
   const { user } = UserAuth();
@@ -41,7 +40,6 @@ export default function Navbar() {
         <h1 className="logo">FLIX AMDN</h1>
       </Link>
       <div style={{flex: 1, display: 'flex', justifyContent: 'center'}}>
-        <AdBanner728 />
       </div>
       <div className="nav-actions">
         <Link href="/search">

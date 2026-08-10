@@ -1,8 +1,6 @@
 import { Inter } from "next/font/google";
 import { AuthContextProvider } from "@/context/AuthContext";
-import PopunderAd from "@/components/PopunderAd";
 import "./globals.css";
-import Script from "next/script";
 
 import { seoKeywords } from "@/lib/seo-keywords";
 
@@ -31,15 +29,8 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={inter.className}>
         <AuthContextProvider>
-          <PopunderAd />
           {children}
         </AuthContextProvider>
-        <Script 
-          src="https://quge5.com/88/tag.min.js" 
-          data-zone="257959" 
-          strategy="afterInteractive" 
-          data-cfasync="false" 
-        />
       </body>
     </html>
   );
